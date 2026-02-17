@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - vue.al</title>
+    <link rel="icon" type="image/png" href="img/logo-nobg.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="img/logo-nobg.png" alt="vue.al logo">
+                <span>vue.al</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#products">Products</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#" class="icon-btn"><i class="fas fa-user"></i></a>
+                <a href="index.html#products" class="icon-btn cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-hero">
+        <div class="page-hero-bg-text">FAQ</div>
+        <div class="page-hero-container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>FAQ</span>
+            </div>
+            <h1 class="page-title">
+                <span class="gradient-text">FREQUENTLY</span>
+                <span class="outline-text">ASKED QUESTIONS</span>
+            </h1>
+            <p class="page-subtitle">Everything you need to know about our services</p>
+        </div>
+    </section>
+
+    <!-- FAQ Content -->
+    <section class="page-content">
+        <div class="page-container">
+
+            <!-- General -->
+            <div class="faq-category">
+                <h2 class="faq-category-title"><i class="fas fa-circle-info"></i> General</h2>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is vue.al?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>vue.al is an online marketplace that offers premium digital subscriptions at significantly reduced prices. We partner with authorized resellers and leverage bulk purchasing to provide services like Netflix, Spotify, Disney+, and many more at a fraction of the retail cost.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How are you able to offer such low prices?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We work directly with regional distributors and authorized resellers who offer volume discounts. By purchasing in bulk across different markets and passing the savings on to our customers, we're able to offer prices that are significantly lower than standard retail pricing. All subscriptions are legitimate and fully functional.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Is vue.al legitimate and safe to use?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. We've been operating since 2023 and have served over 10,000 customers with a 98% satisfaction rate. All transactions are processed through secure payment gateways, and we offer a full money-back guarantee if we're unable to deliver your subscription. You can check our customer reviews on Trustpilot and our Discord community.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do I need to create an account to purchase?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No account is required. You can checkout as a guest by simply providing your email address. However, creating an account allows you to track your orders, manage your subscriptions, and access exclusive member-only deals and early access to new products.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Orders & Delivery -->
+            <div class="faq-category">
+                <h2 class="faq-category-title"><i class="fas fa-truck-fast"></i> Orders & Delivery</h2>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How fast will I receive my subscription?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Most subscriptions are delivered instantly (within 1-5 minutes) after payment confirmation. In rare cases, during peak hours or for certain products, delivery may take up to 30 minutes. If you haven't received your credentials within 1 hour, please contact our support team immediately.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How will I receive my subscription credentials?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Your subscription credentials will be sent directly to the email address you provide during checkout. The email will contain your login details, setup instructions, and important notes about your subscription. We also send a backup copy via your Discord or Telegram username if provided.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What payment methods do you accept?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We accept the following payment methods:</p>
+                        <ul>
+                            <li><strong>Cryptocurrency:</strong> Bitcoin (BTC), Ethereum (ETH), Tether (USDT), Litecoin (LTC), and other major cryptocurrencies</li>
+                            <li><strong>PayPal:</strong> Standard PayPal payments and PayPal balance</li>
+                            <li><strong>Credit/Debit Cards:</strong> Visa, Mastercard, American Express via our secure payment processor</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can I purchase multiple subscriptions at once?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! You can add multiple different subscriptions to your cart and checkout all at once. Each subscription will be delivered separately with its own credentials. There's no limit on how many subscriptions you can purchase in a single order.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>I didn't receive my order. What should I do?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>First, check your spam/junk folder as our emails sometimes end up there. If you still can't find it, contact our support team via Discord, Telegram, or email at support@vue.al with your order number. We typically respond within 15 minutes during business hours and will resolve the issue immediately.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Subscriptions -->
+            <div class="faq-category">
+                <h2 class="faq-category-title"><i class="fas fa-key"></i> Subscriptions</h2>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How long do the subscriptions last?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>All subscriptions listed on our site are monthly unless otherwise stated. Your subscription is active for a full 30 days from the date of activation. You can renew your subscription through our website before it expires to maintain uninterrupted access.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Will my subscription auto-renew?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No, subscriptions do not auto-renew. We believe in giving you full control. You'll receive a reminder email 3 days before your subscription expires, and you can easily renew with a single click from the email or by visiting our website.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can I change the password on my subscription account?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>This depends on the subscription type. For shared accounts (most of our offerings), please do not change the password as it will affect other users and void your warranty. For private/dedicated accounts (marked as "Private" on the product page), you're free to change the password. Check the product description or your delivery email for specific instructions.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What happens if my subscription stops working?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>All subscriptions come with a full replacement warranty for the duration of your subscription period. If your subscription stops working for any reason, contact our support team and we'll provide a replacement within minutes at no additional cost. We guarantee uninterrupted service.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can I use the subscription on multiple devices?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>The number of simultaneous devices depends on the specific subscription plan. Most premium subscriptions (like Netflix Premium, Spotify Family, etc.) support multiple devices. The exact device limit is listed in the product features on each product card. Please stick to the specified limit to ensure stable access.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Support -->
+            <div class="faq-category">
+                <h2 class="faq-category-title"><i class="fas fa-headset"></i> Support</h2>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How can I contact support?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You can reach our support team through multiple channels:</p>
+                        <ul>
+                            <li><strong>Email:</strong> support@vue.al (response within 2 hours)</li>
+                            <li><strong>Discord:</strong> Join our community server for real-time support</li>
+                            <li><strong>Telegram:</strong> @vueal_support (fastest response time)</li>
+                            <li><strong>Contact Form:</strong> Available on our website's contact page</li>
+                        </ul>
+                        <p>Our support team is available 24/7, including weekends and holidays.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is your response time?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our average response time is under 15 minutes during peak hours (9 AM - 11 PM UTC). For off-peak hours, expect a response within 1-2 hours. Urgent issues related to non-delivery or account access are prioritized and typically resolved within 10 minutes.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you have a Discord community?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We have an active Discord community with over 5,000 members. It's the best place to get real-time support, receive announcements about new products and deals, participate in giveaways, and connect with other vue.al customers. Join us using the Discord link in our website footer.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Still have questions -->
+            <div class="faq-cta">
+                <div class="faq-cta-inner">
+                    <i class="fas fa-comments"></i>
+                    <h3>Still have questions?</h3>
+                    <p>Our support team is available 24/7 to help you with anything.</p>
+                    <a href="index.html#contact" class="cta-btn">
+                        <span>CONTACT US</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <img src="img/logo-nobg.png" alt="vue.al logo">
+                    <span>vue.al</span>
+                </a>
+                <p>Your one-stop marketplace for premium subscriptions at unbeatable prices.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-discord"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="index.html#products">Products</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+            <div class="footer-links">
+                <h4>Categories</h4>
+                <a href="index.html#products">Streaming</a>
+                <a href="index.html#products">Music</a>
+                <a href="index.html#products">Gaming</a>
+                <a href="index.html#products">Productivity</a>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="faq.html">FAQ</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="refund.html">Refund Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 vue.al. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileToggle = document.querySelector('.mobile-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        mobileToggle.addEventListener('click', () => {
+            mobileToggle.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // FAQ accordion
+        document.querySelectorAll('.faq-question').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const item = btn.parentElement;
+                const isOpen = item.classList.contains('active');
+                // Close all
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                // Open clicked if wasn't open
+                if (!isOpen) item.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>

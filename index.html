@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vue.al - Cheap Subscriptions for Premium Platforms</title>
+    <link rel="icon" type="image/png" href="img/logo-nobg.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="img/logo-nobg.png" alt="vue.al logo">
+                <span>vue.al</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#" class="icon-btn"><i class="fas fa-user"></i></a>
+                <a href="#" class="icon-btn cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-text">VUE.AL</div>
+        <div class="orbit-decoration">
+            <div class="orbit-ring"></div>
+            <div class="orbit-dot dot-1"></div>
+            <div class="orbit-dot dot-2"></div>
+            <div class="orbit-dot dot-3"></div>
+            <div class="orbit-line"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">PREMIUM</span>
+                    <span class="outline-text">SUBSCRIPTIONS</span>
+                </h1>
+                <p class="hero-subtitle">Access top platforms for a fraction of the price</p>
+                <div class="hero-price">
+                    <span class="price-label">Starting from</span>
+                    <span class="price-amount">$2.99</span>
+                    <span class="price-period">/month</span>
+                </div>
+                <a href="#products" class="cta-btn">
+                    <span>GET IT NOW</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="hero-cards">
+                <div class="floating-card card-1" data-tilt>
+                    <div class="card-badge">Popular</div>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Netflix_icon.svg/500px-Netflix_icon.svg.png?20220806170125" alt="Netflix" class="card-img">
+                    <div class="card-price">$4.99</div>
+                    <div class="card-info">
+                        <h4>Netflix Premium</h4>
+                        <div class="card-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="card-plans">3 Plans</span>
+                    </div>
+                    <button class="card-cart-btn"><i class="fas fa-shopping-cart"></i></button>
+                </div>
+                <div class="floating-card card-2" data-tilt>
+                    <div class="card-badge sale">Hot Deal</div>
+                    <img src="https://www.freeiconspng.com/uploads/spotify-icon-11.png" alt="Spotify" class="card-img">
+                    <div class="card-price">$3.49</div>
+                    <div class="card-info">
+                        <h4>Spotify Premium</h4>
+                        <div class="card-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="card-plans">2 Plans</span>
+                    </div>
+                    <button class="card-cart-btn"><i class="fas fa-shopping-cart"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="hero-glow"></div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="features-container">
+            <div class="feature-box">
+                <div class="feature-tag">INSTANT DELIVERY</div>
+                <div class="feature-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <p>Receive your subscription credentials instantly after payment. No waiting, no delays.</p>
+            </div>
+            <div class="feature-box">
+                <div class="feature-tag">PROTECTED</div>
+                <div class="feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <p>All accounts are secured with warranty and replacement guarantee for your peace of mind.</p>
+            </div>
+            <div class="feature-box">
+                <div class="feature-tag">24/7 SUPPORT</div>
+                <div class="feature-icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <p>Our dedicated support team is available around the clock to assist you with any issues.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="section-header">
+            <h2 class="section-title">
+                <span class="gradient-text">OUR</span>
+                <span class="outline-text">PRODUCTS</span>
+            </h2>
+            <p class="section-subtitle">Premium subscriptions at unbeatable prices</p>
+        </div>
+        <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="streaming">Streaming</button>
+            <button class="filter-btn" data-filter="music">Music</button>
+            <button class="filter-btn" data-filter="gaming">Gaming</button>
+            <button class="filter-btn" data-filter="productivity">Productivity</button>
+            <button class="filter-btn" data-filter="vpn">VPN & Security</button>
+            <button class="filter-btn" data-filter="social">Social</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+            <button class="filter-btn" data-filter="education">Education</button>
+        </div>
+        <div class="products-grid">
+            <!-- Netflix -->
+            <div class="product-card" data-category="streaming">
+                <div class="product-glow"></div>
+                <div class="product-badge">Best Seller</div>
+                <div class="product-icon netflix-img">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Netflix_icon.svg/500px-Netflix_icon.svg.png?20220806170125" alt="Netflix">
+                </div>
+                <h3>Netflix Premium</h3>
+                <p class="product-desc">4K Ultra HD, 4 screens, ad-free streaming</p>
+                <div class="product-features">
+                    <span><i class="fas fa-check"></i> 4K Quality</span>
+                    <span><i class="fas fa-check"></i> 4 Screens</span>
+                    <span><i class="fas fa-check"></i> Downloads</span>
+                </div>
+                <div class="product-pricing">
+                    <div class="product-price">
+                        <span class="original-price">$15.99</span>
+                        <span class="sale-price">$4.99</span>
+                        <span class="price-mo">/mo</span>
+                    </div>
+                    <span class="save-badge">Save 69%</span>
+                </div>
+                <button class="add-to-cart-btn" data-name="Netflix Premium" data-price="4.99">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Add to Cart</span>
+                </button>
+            </div>
+
+            <!-- Spotify -->
+            <div class="product-card" data-category="music">
+                <div class="product-glow"></div>
+                <div class="product-badge hot">Hot Deal</div>
+                <div class="product-icon spotify-img">
+                    <img src="https://www.freeiconspng.com/uploads/spotify-icon-11.png" alt="Spotify">
+                </div>
+                <h3>Spotify Premium</h3>
+                <p class="product-desc">Ad-free music, offline downloads, high quality</p>
+                <div class="product-features">
+                    <span><i class="fas fa-check"></i> Ad-Free</span>
+                    <span><i class="fas fa-check"></i> Downloads</span>
+                    <span><i class="fas fa-check"></i> HiFi Audio</span>
+                </div>
+                <div class="product-pricing">
+                    <div class="product-price">
+                        <span class="original-price">$10.99</span>
+                        <span class="sale-price">$3.49</span>
+                        <span class="price-mo">/mo</span>
+                    </div>
+                    <span class="save-badge">Save 68%</span>
+                </div>
+                <button class="add-to-cart-btn" data-name="Spotify Premium" data-price="3.49">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Add to Cart</span>
+                </button>
+            </div>
+
+            <!-- Disney+ -->
+            <div class="product-card" data-category="streaming">
+                <div class="product-glow"></div>
+                <div class="product-icon disney-img">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Disney_plus_icon.png" alt="Disney+">
+                </div>
+                <h3>Disney+ Premium</h3>
+                <p class="product-desc">Disney, Marvel, Star Wars, Pixar & more</p>
+                <div class="product-features">
+                    <span><i class="fas fa-check"></i> 4K HDR</span>
+                    <span><i class="fas fa-check"></i> 4 Screens</span>
+                    <span><i class="fas fa-check"></i> Downloads</span>
+                </div>
+                <div class="product-pricing">
+                    <div class="product-price">
+                        <span class="original-price">$13.99</span>
+                        <span class="sale-price">$3.99</span>
+                        <span class="price-mo">/mo</span>
+                    </div>
+                    <span class="save-badge">Save 71%</span>
+                </div>
+                <button class="add-to-cart-btn" data-name="Disney+ Premium" data-price="3.99">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Add to Cart</span>
+                </button>
+            </div>
+
+            <!-- YouTube Premium -->
+            <div class="product-card" data-category="streaming">
+                <div class="product-glow"></div>
+                <div class="product-icon youtube-img">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/YouTube_play_button_square_%282013-2017%29.svg/500px-YouTube_play_button_square_%282013-2017%29.svg.png" alt="YouTube">
+                </div>
+                <h3>YouTube Premium</h3>
+                <p class="product-desc">Ad-free videos, background play, YouTube Music</p>
+                <div class="product-features">
+                    <span><i class="fas fa-check"></i> No Ads</span>
+                    <span><i class="fas fa-check"></i> Background</span>
+                    <span><i class="fas fa-check"></i> YT Music</span>
+                </div>
+                <div class="product-pricing">
+                    <div class="product-price">
+                        <span class="original-price">$13.99</span>
+                        <span class="sale-price">$2.99</span>
+                        <span class="price-mo">/mo</span>
+                    </div>
+                    <span class="save-badge">Save 79%</span>
+                </div>
+                <button class="add-to-cart-btn" data-name="YouTube Premium" data-price="2.99">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Add to Cart</span>
+                </button>
+            </div>
+
+            <!-- Xbox Game Pass -->
+            <div class="product-card" data-category="gaming">
+                <div class="product-glow"></div>
+                <div class="product-icon xbox-img">
+                    <img src="https://static.vecteezy.com/system/resources/previews/042/158/696/non_2x/xbox-logo-icon-free-vector.jpg" alt="Xbox">
+                </div>
+                <h3>Xbox Game Pass</h3>
+                <p class="product-desc">Hundreds of games, day-one releases, EA Play</p>
+                <div class="product-features">
+                    <span><i class="fas fa-check"></i> 400+ Games</span>
+                    <span><i class="fas fa-check"></i> Day One</span>
+                    <span><i class="fas fa-check"></i> EA Play</span>
+                </div>
+                <div class="product-pricing">
+                    <div class="product-price">
+                        <span class="original-price">$16.99</span>
+                        <span class="sale-price">$5.99</span>
+                        <span class="price-mo">/mo</span>
+                    </div>
+                    <span class="save-badge">Save 65%</span>
+                </div>
+                <button class="add-to-cart-btn" data-name="Xbox Game Pass" data-price="5.99">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Add to Cart</span>
+                </button>
+            </div>
+
+            <!-- NordVPN -->
+            <div class="product-card" data-category="vpn">
+                <div class="product-glow"></div>
+                <div class="product-icon nord-img">
+                    <img src="https://pbs.twimg.com/profile_images/1618629073969750018/_J6Qi3VW_400x400.jpg" alt="NordVPN">
+                </div>
+                <h3>NordVPN Premium</h3>
+                <p class="product-desc">Fast & secure VPN with 5500+ servers worldwide</p>
+                <div class="product-features">
+                    <span><i class="fas fa-check"></i> 5500+ Servers</span>
+                    <span><i class="fas fa-check"></i> No Logs</span>
+                    <span><i class="fas fa-check"></i> 6 Devices</span>
+                </div>
+                <div class="product-pricing">
+                    <div class="product-price">
+                        <span class="original-price">$12.99</span>
+                        <span class="sale-price">$3.99</span>
+                        <span class="price-mo">/mo</span>
+                    </div>
+                    <span class="save-badge">Save 69%</span>
+                </div>
+                <button class="add-to-cart-btn" data-name="NordVPN Premium" data-price="3.99">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Add to Cart</span>
+                </button>
+            </div>
+
+            <!-- Adobe Creative Cloud -->
+            <div class="product-card" data-category="productivity">
+                <div class="product-glow"></div>
+                <div class="product-badge hot">New</div>
+                <div class="product-icon adobe-img">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Adobe_Acrobat_Reader_icon_%282020%29.svg/960px-Adobe_Acrobat_Reader_icon_%282020%29.svg.png" alt="Adobe">
+                </div>
+                <h3>Adobe Creative Cloud</h3>
+                <p class="product-desc">Photoshop, Illustrator, Premiere Pro & more</p>
+                <div class="product-features">
+                    <span><i class="fas fa-check"></i> 20+ Apps</span>
+                    <span><i class="fas fa-check"></i> 100GB Cloud</span>
+                    <span><i class="fas fa-check"></i> Updates</span>
+                </div>
+                <div class="product-pricing">
+                    <div class="product-price">
+                        <span class="original-price">$54.99</span>
+                        <span class="sale-price">$9.99</span>
+                        <span class="price-mo">/mo</span>
+                    </div>
+                    <span class="save-badge">Save 82%</span>
+                </div>
+                <button class="add-to-cart-btn" data-name="Adobe Creative Cloud" data-price="9.99">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Add to Cart</span>
+                </button>
+            </div>
+
+            <!-- ChatGPT Plus -->
+            <div class="product-card" data-category="productivity">
+                <div class="product-glow"></div>
+                <div class="product-icon chatgpt-img">
+                    <img src="https://static.vecteezy.com/system/resources/previews/024/558/807/non_2x/openai-chatgpt-logo-icon-free-png.png" alt="ChatGPT">
+                </div>
+                <h3>ChatGPT Plus</h3>
+                <p class="product-desc">GPT-4 access, faster responses, priority access</p>
+                <div class="product-features">
+                    <span><i class="fas fa-check"></i> GPT-4</span>
+                    <span><i class="fas fa-check"></i> Priority</span>
+                    <span><i class="fas fa-check"></i> Plugins</span>
+                </div>
+                <div class="product-pricing">
+                    <div class="product-price">
+                        <span class="original-price">$20.00</span>
+                        <span class="sale-price">$6.99</span>
+                        <span class="price-mo">/mo</span>
+                    </div>
+                    <span class="save-badge">Save 65%</span>
+                </div>
+                <button class="add-to-cart-btn" data-name="ChatGPT Plus" data-price="6.99">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Add to Cart</span>
+                </button>
+            </div>
+            <!-- Apple TV+ -->
+            <div class="product-card" data-category="streaming">
+                <div class="product-glow"></div>
+                <div class="product-icon appletv-img">
+                    <img src="https://st.gsmarena.com/imgroot/news/25/10/apple-tv-plus-rebrand/inline/-x500/gsmarena_001.jpg" alt="Apple TV+">
+                </div>
+                <h3>Apple TV+</h3>
+                <p class="product-desc">Award-winning originals, 4K HDR, Dolby Atmos</p>
+                <div class="product-features">
+                    <span><i class="fas fa-check"></i> 4K HDR</span>
+                    <span><i class="fas fa-check"></i> Originals</span>
+                    <span><i class="fas fa-check"></i> Family</span>
+                </div>
+                <div class="product-pricing">
+                    <div class="product-price">
+                        <span class="original-price">$9.99</span>
+                        <span class="sale-price">$2.99</span>
+                        <span class="price-mo">/mo</span>
+                    </div>
+                    <span class="save-badge">Save 70%</span>
+                </div>
+                <button class="add-to-cart-btn" data-name="Apple TV+" data-price="2.99">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Add to Cart</span>
+                </button>
+            </div>
+
+            <!-- Tinder Gold -->
+            <div class="product-card" data-category="social">
+                <div class="product-glow"></div>
+                <div class="product-badge hot">Popular</div>
+                <div class="product-icon tinder-img">
+                    <img src="https://static.vecteezy.com/system/resources/previews/023/986/672/non_2x/tinder-app-logo-tinder-app-logo-transparent-tinder-app-icon-transparent-free-free-png.png" alt="Tinder">
+                </div>
+                <h3>Tinder Gold</h3>
+                <p class="product-desc">Unlimited likes, see who likes you, passport</p>
+                <div class="product-features">
+                    <span><i class="fas fa-check"></i> Unlimited</span>
+                    <span><i class="fas fa-check"></i> Passport</span>
+                    <span><i class="fas fa-check"></i> Boosts</span>
+                </div>
+                <div class="product-pricing">
+                    <div class="product-price">
+                        <span class="original-price">$29.99</span>
+                        <span class="sale-price">$7.99</span>
+                        <span class="price-mo">/mo</span>
+                    </div>
+                    <span class="save-badge">Save 73%</span>
+                </div>
+                <button class="add-to-cart-btn" data-name="Tinder Gold" data-price="7.99">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Add to Cart</span>
+                </button>
+            </div>
+
+            <!-- Canva Pro -->
+            <div class="product-card" data-category="design">
+                <div class="product-glow"></div>
+                <div class="product-badge">Best Value</div>
+                <div class="product-icon canva-img">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQURXSVJcJLHRlQApPQ2jJBniDiuSsdos84MA&s" alt="Canva">
+                </div>
+                <h3>Canva Pro</h3>
+                <p class="product-desc">Premium templates, brand kit, background remover</p>
+                <div class="product-features">
+                    <span><i class="fas fa-check"></i> Templates</span>
+                    <span><i class="fas fa-check"></i> Brand Kit</span>
+                    <span><i class="fas fa-check"></i> 100GB</span>
+                </div>
+                <div class="product-pricing">
+                    <div class="product-price">
+                        <span class="original-price">$12.99</span>
+                        <span class="sale-price">$3.99</span>
+                        <span class="price-mo">/mo</span>
+                    </div>
+                    <span class="save-badge">Save 69%</span>
+                </div>
+                <button class="add-to-cart-btn" data-name="Canva Pro" data-price="3.99">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Add to Cart</span>
+                </button>
+            </div>
+
+            <!-- Duolingo Plus -->
+            <div class="product-card" data-category="education">
+                <div class="product-glow"></div>
+                <div class="product-icon duolingo-img">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJhyOBkI9m73a63Ayf9uQFQdDrLA5aTSJahQ&s" alt="Duolingo">
+                </div>
+                <h3>Duolingo Plus</h3>
+                <p class="product-desc">No ads, offline access, unlimited hearts</p>
+                <div class="product-features">
+                    <span><i class="fas fa-check"></i> No Ads</span>
+                    <span><i class="fas fa-check"></i> Offline</span>
+                    <span><i class="fas fa-check"></i> Hearts</span>
+                </div>
+                <div class="product-pricing">
+                    <div class="product-price">
+                        <span class="original-price">$12.99</span>
+                        <span class="sale-price">$3.49</span>
+                        <span class="price-mo">/mo</span>
+                    </div>
+                    <span class="save-badge">Save 73%</span>
+                </div>
+                <button class="add-to-cart-btn" data-name="Duolingo Plus" data-price="3.49">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Add to Cart</span>
+                </button>
+            </div>
+
+            <!-- Tidal HiFi -->
+            <div class="product-card" data-category="music">
+                <div class="product-glow"></div>
+                <div class="product-icon tidal-img">
+                    <img src="https://i.redd.it/download-custom-tidal-icons-for-android-macos-and-windows-v0-b0al8m0bbcuc1.png?width=1024&format=png&auto=webp&s=ea75b6a0ba1bdfb5a524463212314b0506355130" alt="Tidal">
+                </div>
+                <h3>Tidal HiFi Plus</h3>
+                <p class="product-desc">Lossless audio, Dolby Atmos, master quality</p>
+                <div class="product-features">
+                    <span><i class="fas fa-check"></i> HiFi</span>
+                    <span><i class="fas fa-check"></i> Dolby Atmos</span>
+                    <span><i class="fas fa-check"></i> Offline</span>
+                </div>
+                <div class="product-pricing">
+                    <div class="product-price">
+                        <span class="original-price">$19.99</span>
+                        <span class="sale-price">$5.99</span>
+                        <span class="price-mo">/mo</span>
+                    </div>
+                    <span class="save-badge">Save 70%</span>
+                </div>
+                <button class="add-to-cart-btn" data-name="Tidal HiFi Plus" data-price="5.99">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Add to Cart</span>
+                </button>
+            </div>
+
+            <!-- Fortnite -->
+            <div class="product-card" data-category="gaming">
+                <div class="product-glow"></div>
+                <div class="product-badge hot">Hot</div>
+                <div class="product-icon fortnite-img">
+                    <img src="https://static.wikia.nocookie.net/logopedia/images/d/db/Fortnite_S1.svg/revision/latest/scale-to-width-down/250?cb=20210330161743" alt="Fortnite">
+                </div>
+                <h3>Fortnite V-Bucks</h3>
+                <p class="product-desc">13,500 V-Bucks, battle pass, exclusive skins</p>
+                <div class="product-features">
+                    <span><i class="fas fa-check"></i> 13,500 V-Bucks</span>
+                    <span><i class="fas fa-check"></i> Battle Pass</span>
+                    <span><i class="fas fa-check"></i> Skins</span>
+                </div>
+                <div class="product-pricing">
+                    <div class="product-price">
+                        <span class="original-price">$79.99</span>
+                        <span class="sale-price">$24.99</span>
+                        <span class="price-mo"></span>
+                    </div>
+                    <span class="save-badge">Save 69%</span>
+                </div>
+                <button class="add-to-cart-btn" data-name="Fortnite V-Bucks" data-price="24.99">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Add to Cart</span>
+                </button>
+            </div>
+
+            <!-- Autodesk -->
+            <div class="product-card" data-category="design">
+                <div class="product-glow"></div>
+                <div class="product-badge">Pro</div>
+                <div class="product-icon autodesk-img">
+                    <img src="https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/design/autodesk-1-9tk42xe5gkilt6cqswzbr9.png/autodesk-1-90rm8u7muscnd2xbvudn5c.png?_a=DATAiZAAZAA0" alt="Autodesk">
+                </div>
+                <h3>Autodesk All Apps</h3>
+                <p class="product-desc">AutoCAD, Maya, 3ds Max, Revit & more</p>
+                <div class="product-features">
+                    <span><i class="fas fa-check"></i> AutoCAD</span>
+                    <span><i class="fas fa-check"></i> Maya</span>
+                    <span><i class="fas fa-check"></i> 3ds Max</span>
+                </div>
+                <div class="product-pricing">
+                    <div class="product-price">
+                        <span class="original-price">$235.00</span>
+                        <span class="sale-price">$19.99</span>
+                        <span class="price-mo">/mo</span>
+                    </div>
+                    <span class="save-badge">Save 91%</span>
+                </div>
+                <button class="add-to-cart-btn" data-name="Autodesk All Apps" data-price="19.99">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Add to Cart</span>
+                </button>
+            </div>
+
+            <!-- Microsoft 365 -->
+            <div class="product-card" data-category="productivity">
+                <div class="product-glow"></div>
+                <div class="product-badge">Essential</div>
+                <div class="product-icon microsoft-img">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Microsoft_icon.svg/960px-Microsoft_icon.svg.png" alt="Microsoft">
+                </div>
+                <h3>Microsoft 365</h3>
+                <p class="product-desc">Word, Excel, PowerPoint, 1TB OneDrive</p>
+                <div class="product-features">
+                    <span><i class="fas fa-check"></i> Office Apps</span>
+                    <span><i class="fas fa-check"></i> 1TB Cloud</span>
+                    <span><i class="fas fa-check"></i> 5 Devices</span>
+                </div>
+                <div class="product-pricing">
+                    <div class="product-price">
+                        <span class="original-price">$12.99</span>
+                        <span class="sale-price">$3.99</span>
+                        <span class="price-mo">/mo</span>
+                    </div>
+                    <span class="save-badge">Save 69%</span>
+                </div>
+                <button class="add-to-cart-btn" data-name="Microsoft 365" data-price="3.99">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Add to Cart</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-content">
+                <h2 class="section-title">
+                    <span class="gradient-text">WHY CHOOSE</span>
+                    <span class="outline-text">VUE.AL</span>
+                </h2>
+                <p class="about-text">
+                    We provide premium subscriptions at unbeatable prices. Our platform has served <strong>10,000+</strong> happy customers with a <strong>98%</strong> satisfaction rate.
+                </p>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="10000">0</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="50">0</span>
+                        <span class="stat-label">Products Available</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="98">0</span>
+                        <span class="stat-label">Satisfaction Rate %</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="24">0</span>
+                        <span class="stat-label">Hours Support</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-visual">
+                <div class="glow-card">
+                    <div class="glow-card-inner">
+                        <img src="img/logo-nobg.png" alt="vue.al" class="about-logo">
+                        <h3>vue.al</h3>
+                        <p>Your subscription marketplace</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="section-header">
+            <h2 class="section-title">
+                <span class="gradient-text">WHAT OUR</span>
+                <span class="outline-text">CUSTOMERS SAY</span>
+            </h2>
+        </div>
+        <div class="testimonials-track">
+            <div class="testimonial-card">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"Incredible prices and instant delivery. Got my Netflix in seconds!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">A</div>
+                    <div>
+                        <strong>Alex M.</strong>
+                        <span>Verified Buyer</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"Best subscription store online. Support team is amazing and always helpful."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">S</div>
+                    <div>
+                        <strong>Sarah K.</strong>
+                        <span>Verified Buyer</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <p>"Saved so much money on all my subscriptions. Highly recommend vue.al!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">J</div>
+                    <div>
+                        <strong>James R.</strong>
+                        <span>Verified Buyer</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p>"Quick, reliable, and affordable. What more could you ask for?"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">M</div>
+                    <div>
+                        <strong>Maria L.</strong>
+                        <span>Verified Buyer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2 class="section-title">
+                    <span class="gradient-text">GET IN</span>
+                    <span class="outline-text">TOUCH</span>
+                </h2>
+                <p>Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+                <div class="contact-methods">
+                    <div class="contact-method">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email</strong>
+                            <span>support@vue.al</span>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <i class="fab fa-discord"></i>
+                        <div>
+                            <strong>Discord</strong>
+                            <span>vue.al Community</span>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <i class="fab fa-telegram"></i>
+                        <div>
+                            <strong>Telegram</strong>
+                            <span>@vueal_support</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <select required>
+                        <option value="" disabled selected>Select Subject</option>
+                        <option>General Inquiry</option>
+                        <option>Order Support</option>
+                        <option>Refund Request</option>
+                        <option>Partnership</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">
+                    <span>Send Message</span>
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <img src="img/logo-nobg.png" alt="vue.al logo">
+                    <span>vue.al</span>
+                </a>
+                <p>Your one-stop marketplace for premium subscriptions at unbeatable prices.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-discord"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-links">
+                <h4>Categories</h4>
+                <a href="#">Streaming</a>
+                <a href="#">Music</a>
+                <a href="#">Gaming</a>
+                <a href="#">Productivity</a>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="faq.html">FAQ</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="refund.html">Refund Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 vue.al. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+            <button class="close-cart" id="closeCart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty">
+                <i class="fas fa-shopping-bag"></i>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-amount" id="totalAmount">$0.00</span>
+            </div>
+            <button class="checkout-btn">
+                <span>Checkout</span>
+                <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-overlay" id="checkoutOverlay"></div>
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="checkout-header">
+            <h3><i class="fas fa-lock"></i> Secure Checkout</h3>
+            <button class="close-checkout" id="closeCheckout"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="checkout-body">
+            <!-- Step 1: Order Summary -->
+            <div class="checkout-step active" data-step="1">
+                <div class="step-indicator">
+                    <div class="step-dot active" data-dot="1"><span>1</span></div>
+                    <div class="step-line"></div>
+                    <div class="step-dot" data-dot="2"><span>2</span></div>
+                    <div class="step-line"></div>
+                    <div class="step-dot" data-dot="3"><span>3</span></div>
+                </div>
+                <h4 class="step-title">Order Summary</h4>
+                <div class="checkout-items" id="checkoutItems"></div>
+                <div class="checkout-summary">
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="checkoutSubtotal">$0.00</span>
+                    </div>
+                    <div class="summary-row discount">
+                        <span>Discount</span>
+                        <span class="discount-amount">-$0.00</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span id="checkoutTotal">$0.00/mo</span>
+                    </div>
+                </div>
+                <div class="promo-code">
+                    <input type="text" placeholder="Promo code" id="promoInput">
+                    <button class="promo-btn" id="promoBtn">Apply</button>
+                </div>
+                <button class="checkout-next-btn" data-next="2">
+                    <span>Continue</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <!-- Step 2: Account Details -->
+            <div class="checkout-step" data-step="2">
+                <div class="step-indicator">
+                    <div class="step-dot completed" data-dot="1"><i class="fas fa-check"></i></div>
+                    <div class="step-line active"></div>
+                    <div class="step-dot active" data-dot="2"><span>2</span></div>
+                    <div class="step-line"></div>
+                    <div class="step-dot" data-dot="3"><span>3</span></div>
+                </div>
+                <h4 class="step-title">Account Details</h4>
+                <div class="checkout-form">
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="your@email.com" id="checkoutEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Discord / Telegram Username</label>
+                        <input type="text" placeholder="@username" id="checkoutUsername">
+                    </div>
+                    <p class="form-note"><i class="fas fa-info-circle"></i> We'll send your subscription credentials to this email.</p>
+                </div>
+                <div class="checkout-nav-btns">
+                    <button class="checkout-back-btn" data-back="1">
+                        <i class="fas fa-arrow-left"></i>
+                        <span>Back</span>
+                    </button>
+                    <button class="checkout-next-btn" data-next="3">
+                        <span>Continue</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 3: Payment -->
+            <div class="checkout-step" data-step="3">
+                <div class="step-indicator">
+                    <div class="step-dot completed" data-dot="1"><i class="fas fa-check"></i></div>
+                    <div class="step-line active"></div>
+                    <div class="step-dot completed" data-dot="2"><i class="fas fa-check"></i></div>
+                    <div class="step-line active"></div>
+                    <div class="step-dot active" data-dot="3"><span>3</span></div>
+                </div>
+                <h4 class="step-title">Payment Method</h4>
+                <div class="payment-methods">
+                    <label class="payment-option active">
+                        <input type="radio" name="payment" value="crypto" checked>
+                        <div class="payment-card">
+                            <i class="fab fa-bitcoin"></i>
+                            <div>
+                                <strong>Cryptocurrency</strong>
+                                <span>BTC, ETH, USDT, LTC</span>
+                            </div>
+                            <div class="payment-check"><i class="fas fa-check"></i></div>
+                        </div>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="paypal">
+                        <div class="payment-card">
+                            <i class="fab fa-paypal"></i>
+                            <div>
+                                <strong>PayPal</strong>
+                                <span>Fast & secure payment</span>
+                            </div>
+                            <div class="payment-check"><i class="fas fa-check"></i></div>
+                        </div>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="card">
+                        <div class="payment-card">
+                            <i class="fas fa-credit-card"></i>
+                            <div>
+                                <strong>Credit / Debit Card</strong>
+                                <span>Visa, Mastercard, Amex</span>
+                            </div>
+                            <div class="payment-check"><i class="fas fa-check"></i></div>
+                        </div>
+                    </label>
+                </div>
+                <div class="checkout-total-final">
+                    <span>You'll pay:</span>
+                    <span class="final-amount" id="finalAmount">$0.00/mo</span>
+                </div>
+                <div class="checkout-nav-btns">
+                    <button class="checkout-back-btn" data-back="2">
+                        <i class="fas fa-arrow-left"></i>
+                        <span>Back</span>
+                    </button>
+                    <button class="checkout-pay-btn" id="payBtn">
+                        <i class="fas fa-lock"></i>
+                        <span>Place Order</span>
+                    </button>
+                </div>
+                <div class="checkout-trust">
+                    <span><i class="fas fa-shield-alt"></i> Secure Payment</span>
+                    <span><i class="fas fa-bolt"></i> Instant Delivery</span>
+                    <span><i class="fas fa-undo"></i> Money Back Guarantee</span>
+                </div>
+            </div>
+
+            <!-- Success -->
+            <div class="checkout-step" data-step="success">
+                <div class="checkout-success">
+                    <div class="success-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Order Placed Successfully!</h3>
+                    <p>Your subscription credentials will be sent to your email within minutes.</p>
+                    <div class="order-id">Order #VUE-<span id="orderId"></span></div>
+                    <button class="checkout-done-btn" id="checkoutDone">
+                        <span>Continue Shopping</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Item added to cart!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
